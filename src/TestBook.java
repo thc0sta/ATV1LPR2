@@ -1,33 +1,43 @@
 public class TestBook {
-
     public static void main(String[] args) {
-
-        // CRIAÇÃO DOS AUTORES
         Author[] authors = new Author[2];
 
         authors[0] = new Author(
-                "Autor 01",
-                "autor01@somewhere.com.br",
+                "Théo Vera Aguiar da Costa",
+                "theodacosta@gmail.com",
                 'm'
         );
 
         authors[1] = new Author(
-                "Autor 02",
-                "autor02@nowhere.com.br",
+                "Guilherme Torres Postigo",
+                "guilhermepostigo@gmail",
                 'm'
         );
 
-
-        // CRIAÇÃO DO LIVRO
         Book testeBook = new Book(
                 "Java for Dummy",
                 authors,
-                20.00,
-                100
+                19.99,
+                99
         );
 
-        // TESTE
-        System.out.println("TESTE DO BOOK");
+        // Teste dos getters
+        System.out.println("Nome: " + testeBook.getName());
+        System.out.println("Preço: " + testeBook.getPrice());
+        System.out.println("Quantidade: " + testeBook.getQty());
+        System.out.println("Autores: " + testeBook.getAuthorNames());
+
+        // Teste do toString()
+        System.out.println(testeBook);
+
+        // Teste dos setters
+        testeBook.setPrice(25.50);
+        testeBook.setQty(120);
+
+        System.out.println("Depois das alterações:");
+        System.out.println("Preço: " + testeBook.getPrice());
+        System.out.println("Quantidade: " + testeBook.getQty());
         System.out.println(testeBook);
     }
 }
+
