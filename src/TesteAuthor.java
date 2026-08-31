@@ -4,9 +4,9 @@ public class TesteAuthor {
         // Testar construtor com os dados
         Author author = new Author("Théo da Costa", "theo.costa@aluno.ifsp.edu.br", 'm');
 
-        // Verificar o método toString
+        // Verificar o método
         System.out.println("Saída do toString():");
-        System.out.println(author.toString());
+        System.out.println(author);
         System.out.println();
 
         // Testar o Setter
