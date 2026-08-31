@@ -1,37 +1,26 @@
 
 public class TestAuthor {
-
     public static void main(String[] args) {
-
-        // teste construtor
-
+        // Teste do construtor
         Author author = new Author(
-                "Théo da Costa",
-                "theodacosta1307@gmail.com",
+                "Wellington Tuler",
+                "tulermoraes@yahoo.com",
                 'm'
         );
-        System.out.println("TESTE CONSTRUTOR");
-        System.out.println("Autor criado com sucesso!");
-        System.out.println();
 
-        // teste do getter
-        System.out.println("TESTE DOS GETTERS");
+        // Teste dos getters
         System.out.println("Nome: " + author.getName());
         System.out.println("E-mail: " + author.getEmail());
         System.out.println("Gênero: " + author.getGender());
-        System.out.println();
 
+        // Teste do toString()
+        System.out.println(author);
 
-        // teste do setter
-        System.out.println("TESTE DO SETTER");
-        System.out.println("E-mail antes: " + author.getEmail());
-        author.setEmail("novoemail@gmail.com");
-        System.out.println("E-mail depois: " + author.getEmail());
-        System.out.println();
+        // Teste do setter
+        author.setEmail("novoemail@email.com");
 
-
-        // teste do tostring
-        System.out.println("TESTE DO TOSTRING");
+        System.out.println("E-mail alterado: " + author.getEmail());
         System.out.println(author);
     }
 }
+
